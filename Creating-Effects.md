@@ -1,6 +1,6 @@
 This section in the Wiki will go over a few methods used in the base effects, and the variables and such at your disposal.
 
-Quick note that this might be lengthy as it lists out all the default variables for sprites and bitmaps, along side their extra ModShot functions, if you are already familiar with these just reas the `Message System Variables` and the `Methods/Tricks` section  
+Quick note that this might be lengthy as it lists out all the default variables for sprites and bitmaps, along side their extra ModShot functions, if you are already familiar with these just read the [Message System Variables](https://github.com/CryroFox/OneType/wiki/Creating-Effects/#message-system-variables) and the [Methods/Tricks](https://github.com/CryroFox/OneType/wiki/Creating-Effects/#Methods/Tricks) section  
 
 # Overview
 At the top of the charAnimate sits a bunch of quick-call variables that may or may not be useful
@@ -167,7 +167,7 @@ Gets the box (Rect) used when drawing a string str with the draw_text method. Do
 
 # Methods/Tricks
 
-#### When creating extra variables to be stored for a character in an effect what I typically do is this line at the top of the effect
+### When creating extra variables to be stored for a character in an effect what I typically do is this line at the top of the effect
 
     @letters[i][:Extra] = {`whatever the fuck youre storing in this hash`} if @letters[i][:Extra] == {}
 ### When you need to force the text to be redrawn for an effect (colour changing redraws it automatically) you can paste this snippet
