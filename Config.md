@@ -16,12 +16,12 @@ Ed Message is the @ed text properties, really only being effects as there isn't 
 `@BottomY` - the Y position for `Change Text Options` bottom position
 
 ## - Colours -
-### `@colours`
+### @colours
 `@colours` is a small array of all the colours used in \c[`#`]
 this has not been changed from base-game at all, however you may absolutely change it and even infinitely expand it!
 ## - Blip Properties -
 
-### `@blips`    
+### @blips   
 `@blips` is the hash containing the ID's for all the BlipSounds and is referenced in \b[`#`].
 
 _Example of the Hash:_
@@ -30,7 +30,7 @@ ID | Sound File
  1 | 'text' 
  2 | 'text robot'
 
-### `@Blip_Prefixes`
+### @Blip_Prefixes
 `@Blip_Prefixes` is another hash that contains the prefixes for each sound, the only example being robots using the robot sound if a message starts with `[`
 
 _Example of the Hash:_
@@ -39,7 +39,7 @@ Prefix | Sound File
  `[` | 'text_robot' 
  `*` | 'text_ut'  ~~this is a joke example~~
 
-### `@Blip_Faces`
+### @Blip_Faces
 `@Blip_Faces` is a hash that allows you to tie a text sound to a set of _Faces_. There is no base-game example of this, however this can prove to be rather useful in a modded setting.
 
  _Example of the Hash:_
@@ -51,7 +51,7 @@ Facesprite Name | Sound File
 the Facesprite refers to the base of the filename, example being `'niko'` covers everything starting with `niko`
 `niko_speak`, `niko1`, `niko_83c` all would use the `cat_1` sound.
 
-### `@Blip_Ranges`
+### @Blip_Ranges
 `@Blip_Ranges` is a ***required*** hash, if the blip sound played is not listed in here the game ***will*** crash.
 
 the hash itself is quite simple and handles the pitch randomization of any given sound.
@@ -65,12 +65,12 @@ Sound File | Range
 
 ## - Misc Properties -
 
-### `@MessageCursor`
+### @MessageCursor
 When `@MessageCursor` is true a █ will be added to the end of the message blinking like a terminal cursor.
 
-***`PLEASE NOTE THIS FEATURE IS EXPIRIMENTAL AT THE MOMENT AND HAS A LOT OF VISUAL BUGS IN ITS CURRENT STATE`***
+> ***PLEASE NOTE THIS FEATURE IS EXPIRIMENTAL AT THE MOMENT AND HAS A LOT OF VISUAL BUGS IN ITS CURRENT STATE***
 
-### `@BlipFolder`
+### @BlipFolder
 By default `@BlipFolder` is set to `'SE'` as that's where base-game stores all it's text sounds, however this value can be changed to any folder name you want, the folders always being a subfolder of `Audio`. 
 
 `(I personally like making a folder called TS)`
