@@ -75,8 +75,29 @@ By default `@BlipFolder` is set to `'SE'` as that's where base-game stores all i
 
 `(I personally like making a folder called TS)`
 
-### - Text Effects -
+## - Text Effects -
 > ***Disclaimer:*** 
  this only covers how the method itself functions and does not go over every variable and method used to create new text effects, but rather describes how the method itself works and what to note about it at face value, along with it listing the default effects the script is shipped with, these default effects may change at any point and can even be personally removed yourself in your config or modified in any way
 
+### charAnimate
+`charAnimate` is the method called when rendering effects and handles all of the animating and processing of how an effect should look.
+> I shouldn't have to explain to not be startled by all the variables and code stuff at the top like the case if you're going in to modify this, so if you're startled by all of it and don't know code that well, perhaps this isn't the place for you and maybe you should have someone help you modify this section
 
+The main Case statement for this assigns each number an animation, the defaults being
+
+0. None/Reset
+1. Shaky
+2. Wavy
+3. Rainbow
+4. Rainbow Wavy
+5. Flickering
+
+# ED Message
+
+> ***NOTE:*** Where it stands currently, there is not any extra config for the Ed_Message besides it's own charAnimate method that functions identical to the one already mentioned, as such nothing will be written here besides the small list of the effects it ships with `(note that you can copy over effects from the other method here just fine)`
+
+0. None/Reset
+1. Shaky
+2. Glitch `(this one is a rather large effect and needs to only be called once at the start of a message, seriously, give it a try)`
+3.  Wavy
+4.  Rainbow Wave
