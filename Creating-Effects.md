@@ -1,6 +1,6 @@
 This section in the Wiki will go over a few methods used in the base effects, and the variables and such at your disposal.
 
-Quick note that this might be lengthy as it lists out all the default variables for sprites and bitmaps, along side their extra ModShot functions, if you are already familiar with these just read the [Message System Variables](https://github.com/CryroFox/OneType/wiki/Creating-Effects/#message-system-variables) and the [Methods/Tricks](https://github.com/CryroFox/OneType/wiki/Creating-Effects/#Methods/Tricks) section  
+Quick note that this might be lengthy as it lists out all the default variables for sprites and bitmaps, along side their extra ModShot functions, if you are already familiar with these just read the [Message System Variables](https://github.com/CryroFox/OneType/wiki/Creating-Effects/#message-system-variables) and the [Methods/Tricks](https://github.com/CryroFox/OneType/wiki/Creating-Effects/#MethodsTricks) section  
 
 # Overview
 At the top of the charAnimate sits a bunch of quick-call variables that may or may not be useful
