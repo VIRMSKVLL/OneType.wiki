@@ -1,4 +1,3 @@
-# — Animated Facesprites —
 Animated Facesprites aren't very complicated to create, however still notable enough to have a Wiki Page on how to set them up
 
 ## Creating an Animated Facesprite
